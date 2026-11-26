@@ -1,3 +1,9 @@
+# AI 技能庫（AI_Skills）
+
+- 這是什麼：個人自訂 AI Skill 的集中存放庫（目前 19 個）。
+- 用途：給 AI 助手讀取並執行各項技能，不是網站專案。
+- 公開或私有：公開（Public），沒有 GitHub Pages 網站。
+
 # AI Skills
 
 個人所有 AI Skill 內容的集中管理倉庫（共 19 個自訂 Skills）。
