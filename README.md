@@ -4,9 +4,7 @@
 - 用途：給 AI 助手讀取並執行各項技能，不是網站專案。
 - 公開或私有：公開（Public），沒有 GitHub Pages 網站。
 
-# AI Skills
-
-個人所有 AI Skill 內容的集中管理倉庫（共 20 個自訂 Skills）。
+維護與同步規範見 [AGENTS.md](AGENTS.md)。
 
 ## Skills 目錄
 
