@@ -1,6 +1,6 @@
 # AI 技能庫（ai-skills）
 
-- 這是什麼：個人自訂 AI Skill 的集中存放庫（目前 20 個）。
+- 這是什麼：個人自訂 AI Skill 的集中存放庫（目前 21 個）。
 - 用途：給 AI 助手讀取並執行各項技能，不是網站專案。
 - 公開或私有：公開（Public），沒有 GitHub Pages 網站。
 
@@ -24,6 +24,7 @@
 | 每日信箱巡檢 | `daily-email-triage` | 自動掃描近期未讀 Gmail，產出高密度電子報摘要、股票申購套利與帳務提醒報告，並在確認後協助清理雜信 | [SKILL.md](daily-email-triage/SKILL.md) |
 | 去偽存真 | `deconstruct-article` | 以內行人、略帶毒舌的口吻，拆解文章寫作意圖、物理／商業現實與利益結構 | [SKILL.md](deconstruct-article/SKILL.md) |
 | 本體論系統模型設計 | `design-ontology-model` | 參考 Palantir Ontology 四元素，為指定對象或領域建立可運作的本體論系統模型 | [SKILL.md](design-ontology-model/SKILL.md) |
+| 文件 AI 化 | `document-to-ai-readable` | 將大型文件（合約、規範、報告書）切成一章一個 Markdown 加索引、頁碼標記、圖片頁警告與預切圖，讓 AI 只讀相關章節、能可靠引用，不整份丟入 | [SKILL.md](document-to-ai-readable/SKILL.md) |
 | 火力電廠電氣解說 | `explain-thermal-power-electrical` | 以電氣維護角度解說火力電廠設備或系統的運作原理、關鍵電氣元件、維護要點與安全注意事項 | [SKILL.md](explain-thermal-power-electrical/SKILL.md) |
 | 知識圖譜筆記轉換 | `knowledge-graph-note-converter` | 將原始文本轉換為帶有嚴格受控 YAML Frontmatter（`entities` 與 `relations`）且完整保留原文的 Markdown 知識圖譜筆記 | [SKILL.md](knowledge-graph-note-converter/SKILL.md) |
 | 一手資料追查 | `knowledge-trace` | 追蹤包裝精美的演講或文章背後的原始數據、可重現方法、失敗細節與隱性知識 | [SKILL.md](knowledge-trace/SKILL.md) |
