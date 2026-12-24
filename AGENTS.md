@@ -23,7 +23,7 @@
 
 ## 1. 專案定位（Single Source of Truth）
 
-- 本倉庫為使用者所有**個人自訂 AI Skill 的唯一中央真實來源（Single Source of Truth）**，定位為個人日常技能庫。與 agent-dotfiles 工具箱 `skills/` 的分工：本庫放給 AI 助手執行個人任務的技能；agent-dotfiles 只放開新專案／維護專案用的工具技能。現有技能不搬家，新技能依此界線決定放哪邊，原則上不重複存放；例外：使用者明說也要放進本庫的專案維護技能（例如 audit-project-docs，同時存放在 agent-dotfiles 工具箱），兩邊各存一份並保持內容同步，修改時兩邊一起改。
+- 本倉庫為使用者所有**個人自訂 AI Skill 的唯一中央真實來源（Single Source of Truth）**，定位為個人日常技能庫。與 agent-dotfiles 工具箱 `skills/` 的分工：本庫放給 AI 助手執行個人任務的技能；agent-dotfiles 只放開新專案／維護專案用的工具技能。新技能依此界線決定放哪邊，每個技能只有一個家，不重複存放；開專案／維護專案用的技能（例如 audit-project-docs）只放 agent-dotfiles 工具箱，本庫不放副本。
 - 本倉庫純粹存放供 AI 讀取執行的技能定義檔，並非網站專案，不啟用 GitHub Pages。
 - 當使用者在任何 AI 平台新增或修改個人 Skill 時，最終都應同步歸檔回本倉庫，避免技能散落於單一平台的私有設定中。
 

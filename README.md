@@ -1,6 +1,6 @@
 # AI 技能庫（ai-skills）
 
-- 這是什麼：個人自訂 AI Skill 的集中存放庫（目前 21 個）。
+- 這是什麼：個人自訂 AI Skill 的集中存放庫（目前 20 個）。
 - 用途：給 AI 助手讀取並執行各項技能，不是網站專案。
 - 公開或私有：公開（Public），沒有 GitHub Pages 網站。
 
@@ -13,7 +13,7 @@
 | 防爆電氣規格顧問 | `advise-explosion-proof-electrical` | 火力發電廠（含燃氣、混氫機組）危險場所防爆電氣技術規範規格書撰寫與區域劃分、設備選型、標示解答 | [SKILL.md](advise-explosion-proof-electrical/SKILL.md) |
 | 公司分析入門報告 | `analyze-company-for-beginners` | 針對指定公司或股票代號，撰寫給投資新手看的商業本質分析與財報教學報告 | [SKILL.md](analyze-company-for-beginners/SKILL.md) |
 | 文章防雷評估 | `article-value-evaluator` | 評估文章的資訊價值、論證品質與可信度，防止浪費時間在內容農場或缺乏事實根據的文章 | [SKILL.md](article-value-evaluator/SKILL.md) |
-| 專案文件健檢 | `audit-project-docs` | 以盲測、複述與情境模擬檢視專案規則文件（AGENTS.md／README／SOP）的漏洞、矛盾與含糊，產出問題清單與修法；同時存放在 agent-dotfiles 工具箱 | [SKILL.md](audit-project-docs/SKILL.md) |
+| 專案文件健檢 | `audit-project-docs` | 開專案／維護專案用的技能，只存放在 agent-dotfiles 工具箱，本庫不放副本 | [工具箱](https://github.com/ckw10326/agent-dotfiles/tree/main/skills/audit-project-docs) |
 | 遊戲字幕清洗 | `clean-game-subtitles` | 清洗遊戲攻略影片字幕，移除贅字並保留所有攻略數據與細節 | [SKILL.md](clean-game-subtitles/SKILL.md) |
 | 聊天教練 | `coach-chat-replies` | 協助約會、曖昧與交往對象的聊天回覆（覆盤模式／準備模式） | [SKILL.md](coach-chat-replies/SKILL.md) |
 | 泰拳新手教練 | `coach-muay-thai-beginner` | 零基礎泰拳新手的長期教練，引導練習目標、診斷問題並提供精準技術指導 | [SKILL.md](coach-muay-thai-beginner/SKILL.md) |
